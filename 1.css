@@ -1,0 +1,380 @@
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+ 
+
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #8B4513;
+    padding: 30px;
+    position:sticky;
+    top: 0;
+    z-index: 1;
+
+}
+.navbar ul{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 60px;
+    position: relative;
+    left: 90px;
+    font-weight: bold;
+    color: white;
+    font-size: 20px;
+}
+.nav{
+    display: flex;
+    align-items: center;
+    position: relative;
+    right: 55px;
+    font-weight: bold;
+    color: white;
+     font-family: "Dancing Script", cursive;
+    font-size: 17px;
+    gap: 2px;
+    text-align: center;
+
+}
+#click:checked~.navbar ul{
+    display: block;
+}
+#click{
+    display: none;
+}
+.hero{
+    display: flex;
+    justify-content: space-around;
+    background-color: #8B4513;
+    align-items: center;
+    padding: 70px;
+}
+.herobtn{
+    display: flex;
+    gap: 40px;
+}
+.hero1{
+    position: relative;
+    right: 40px;
+    
+}
+.hero1 h2{
+    font-size: 30px;
+    font-family: "minivhhgfgh", cursive;
+    color:orange;
+}
+.hero1 h1{
+    color: white;
+    font-weight: bold;
+}
+.hero1 p{
+    color: white;
+}
+.hero2{
+display: flex;
+gap: 30px;
+}
+.herobtn1{
+    height: 30px;
+    width: 100px;
+    border-radius: 27px;
+    border: none;
+    background-color: orange;
+    
+}
+.herobtn2{
+    height: 30px;
+    width: 100px;
+    border-radius: 27px;
+    border: 2px solid white;
+}
+.son{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 60px;    
+}
+.son1 p{
+    text-align: center;
+}
+.soni img{
+     width: 450px;        
+      height: 450px;     
+      border-radius: 50%;  
+      object-fit: cover;   
+      border: 5px solid white; 
+      box-shadow: 5px 4px 10px rgba(0,0,0,0.2);
+      position: relative;
+      right: 40px; 
+}
+.son1 h1{
+text-align: center;
+margin-bottom: 30px;
+text-decoration: underline;
+text-underline-offset: 10px;
+text-decoration-color: orange;
+}
+.son p{
+    line-height: 25px;
+    font-size: 20px;
+
+}
+.son2{
+
+    margin-top: 30px;
+    align-items: center;
+    display: flex;
+    gap: 30px;
+    position:relative;
+    left: 200px;
+}
+.our{
+    background-color:rgba(0, 0, 0, 0.836 );
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    padding: 40px;
+    text-decoration: underline;
+    text-underline-offset: 10px;
+    text-decoration-color: orange;
+}
+.soon{
+    display:flex;
+    justify-content: space-evenly;
+    padding: 30px;
+    background-color: rgba(0, 0, 0, 0.836);
+    padding: 60px;
+    align-items: center;
+    flex-wrap: wrap;
+
+    
+}
+.soon1 h4{
+    color: white;
+    font-weight: bold;
+    font-size: 25px;
+    text-align: center;
+    margin-top: 20px;
+}
+.soon1 p{
+    color: white;
+    text-align: center;
+    margin-top: 15px;
+}
+.heera{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color:rgba(0, 0, 0, 0.836) ;
+    padding: 50px;
+}
+.listitem{
+    gap: 50px;
+    display: flex;
+    justify-content: space-around;
+    padding: 60px;
+    text-align: center;
+}
+.listitem img{
+    height: 250px;
+    width: 250px;
+    border-radius: 50%;
+    box-shadow: 0 3px 4px  black;
+}
+.listitem h3{
+    color: black;
+    font-weight: bold;
+    margin-top: 30px;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.listitem p{
+    color: black;
+    margin-top: 10px;
+
+}
+.list h1{
+    text-align: center;
+    text-decoration: underline;
+    text-decoration-color: orange;
+    text-underline-offset: 8px;
+    font-weight: bold;
+    margin-top: 50px;
+}
+.gal{
+    padding: 20px;
+    text-align: center;
+    font-weight: bold;
+    text-decoration: underline;
+    text-decoration-color: orange;
+    text-underline-offset: 10px;
+    margin-bottom: 10px;
+
+}
+.gallery{
+    display: flex;
+    justify-content: space-around;
+    padding: 30px 20px;
+    flex-wrap: wrap;
+}
+.gallery img{
+    border-radius: 15px;
+}
+.gallery2{
+    display: flex;
+    justify-content: space-around;
+    padding: 30px;
+}
+.gallery2 img{
+    border-radius: 15px;
+}
+.cont{
+    padding: 40px;
+    background-color: antiquewhite;
+    text-align: center;
+    font-weight: bold;
+    text-decoration: underline;
+    text-underline-offset: 10px;
+    text-decoration-color: orange;
+    
+}
+.data{
+    display: flex;
+    justify-content: space-between;
+    padding: 60px 60px;
+    background-color:white;
+    
+}
+.data1 div {
+   display: flex;
+   gap: 10px;
+   line-height: 40px;
+   align-items: center;
+
+}
+
+.input1 input{
+   height: 40px;
+   width: 280px;
+   padding-left: 5px;
+}
+.input3 input{
+    height: 40px;
+    width: 280px;
+    padding-left: 5px;
+    padding-bottom: 30px;
+    
+}
+.btn5{
+    padding: 5px 20px;
+    border-radius: 15px ;
+    border: none;
+    background-color: #8B4513;
+    color: white;
+    font-weight: bold;
+}
+
+#name{
+     height: 50px;
+   width: 280px;
+   padding-left: 5px;
+   margin-top: 10px;
+   cursor: pointer;
+}
+#email{
+      height: 50px;
+   width: 280px;
+   padding-left: 5px;
+   cursor: pointer;
+
+}
+#password{
+     height: 50px;
+   width: 280px;
+   padding-left: 5px;
+   cursor: pointer;
+    
+}
+#submit{
+     padding: 5px 20px;
+    border-radius: 15px ;
+    border: none;
+    background-color: #8B4513;
+    color: white;
+    font-weight: bold;
+    margin-top: 20px;
+    cursor: pointer;
+
+}
+
+@media screen and (max-width:850px) {
+    .navbar label{
+        display:block;
+    }
+    .navbar ul{
+        display: none;
+        position: absolute;
+        top: 100px;
+        line-height: 40px;
+        left: 0;
+
+        
+        background-color: rgb(255, 132, 0);
+
+    }
+    .hero img{
+        height: 100px;
+    }
+    .soni img{
+        height: 300px;
+        width: 300px;
+    }
+    .soni{
+    margin-left: 35px;
+    margin-bottom: 30px;
+    }
+    .son2{
+        position:relative;
+        left:60px;
+        
+    }
+    .soon{
+        gap: 30px;
+        
+    }
+    .gallery img{
+        width: 100px;
+        height: 100px;
+        
+    }
+    .gallery2 img{
+        height: 100px;
+        width: 100px;
+        
+    }
+    #name{
+        width: 90px;
+        height: 20px;
+    }
+    #email{
+        width: 90px;
+        height: 20px;
+    }
+    #password{
+        width: 1px;
+        height: 20px;
+    }
+    
+
+    
+}
+
+
+
+
+
+
