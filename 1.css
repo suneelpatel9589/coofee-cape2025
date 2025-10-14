@@ -32,7 +32,7 @@
     display: flex;
     align-items: center;
     position: relative;
-    right: 55px;
+    right: 30px;
     font-weight: bold;
     color: white;
      font-family: "Dancing Script", cursive;
@@ -46,6 +46,18 @@
 }
 #click{
     display: none;
+}
+.herf{
+    display: flex;
+    align-content: center;
+    gap: 10px;
+}
+#login{
+    color: white;
+    text-decoration: none;
+    text-transform:capitalize;
+    font-weight: bold;
+    font-size: 20px;
 }
 .hero{
     display: flex;
@@ -310,6 +322,69 @@ text-decoration-color: orange;
     cursor: pointer;
 
 }
+.moo{
+    padding: 20px;
+    background-color:rgb(255, 192, 203);
+    text-align: center;
+    
+}
+
+.hoo{
+    display: flex;
+    background-color: rgb(240, 138, 13);
+    align-items: center;
+    text-align: center;
+    padding: 60px;
+    justify-content: space-around;
+
+}
+.hoo div{
+    background-color: antiquewhite;
+    width: 380px;
+    height: auto;
+    padding-top: 20px;
+    border-radius: 20px;
+    
+}
+.heroit{
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20PX;
+
+    
+    
+}
+.form{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: ;
+    background-color:skyblue;
+    padding: 6px 10px;
+    border-radius:10px;
+    text-transform: uppercase;
+}
+
+.heroit p{
+    background-color:skyblue;
+    padding:5px 20px;
+    border-radius: 10px;
+    font-weight: bold;
+    
+}
+.heroit button{
+    background-color: skyblue;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 10px;
+    color:black;
+    font-weight: bold;
+    cursor: pointer;
+}
+.heroit button:hover{
+    background-color: red;
+}
+
 
 @media screen and (max-width:850px) {
     .navbar label{

@@ -1,0 +1,232 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+/* sign form */
+.sec4{
+    background-image: url(wallhaven-qr27rq.jpg);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.h4{
+    text-align: center;
+}
+.sec5{
+    background-color:pink;
+    height: 550PX;
+    width: 450PX;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-left: 8px solid orangered;
+    border-right: 8px solid orangered;
+    border-radius: 20px;
+
+}
+.sec5 input{
+    background-color:white;
+    height: 40px;
+    width: 350px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    
+}
+#sum1{
+
+    background-color:orangered;
+    width: 250px;
+    margin-left: 40px;
+    border: none;
+    margin-top: 30px;
+     color: white;
+    font-size: 15px;
+    font-weight: bold;
+
+
+}
+
+
+/*login form */
+.sec{
+    background-image: url(wallhaven-qr27rq.jpg);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.h4{
+    text-align: center;
+    margin-bottom: 30px;
+}
+.cyb{
+    background-color:pink;
+    height: 400PX;
+    width: 450PX;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-top-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+    border-left: 5px solid orangered;
+    border-right: 5px solid orangered;
+
+}
+.cyb input{
+    background-color:white;
+    height: 40px;
+    width: 350px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    
+}
+#cyb2{
+    background-color:orangered;
+    width: 250px;
+    height: 40px;
+    margin-left: 40px;
+    border: none;
+    font-weight: bold;
+    color: white;
+    font-size: 15px;
+}
+
+
+/* send html */
+.moo{
+    padding: 20px;
+    background-color:rgb(255, 192, 203);
+    text-align: center;
+    margin-top: 40px;
+    
+}
+
+.hoo{
+    display: flex;
+    background-color:orange;
+    align-items: center;
+    text-align: center;
+    padding: 60px;
+    justify-content: space-around;
+
+}
+.hoo div{
+    background-color: antiquewhite;
+    width: 380px;
+    height: auto;
+    padding-top: 20px;
+    border-radius: 20px;
+    
+}
+.heroit{
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20PX;
+    
+}
+
+.heroit p{
+    background-color:skyblue;
+    padding:5px 20px;
+    border-radius: 10px;
+    font-weight: bold;
+    
+}
+.heroit button{
+    background-color: skyblue;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 10px;
+    color:black;
+    font-weight: bold;
+    cursor: pointer;
+}
+.heroit button:hover{
+    background-color: red;
+}
+
+
+/* bookform css */
+
+.come{
+    background-image:url(back2.jpg) ;
+    background-position: center;
+    height: 100vh;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+
+}
+.come1{
+    background-color: rgb(210, 255, 196);
+    width: 450px;
+    height:700px;
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+    border-top-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+    border-left: 5px  solid #fa5716;
+
+}
+.fill{
+    text-align: center;
+    margin-bottom: 20px;
+}
+.input1{
+    width: 350px;
+    height: 30px;
+}
+.pin{
+    width: 150px;
+    height: 30px;
+}
+.mapbtn{
+    width: 150px;
+    height: 25px;
+    background-color: rgb(106, 106, 236);
+    border: none;
+    color: white;
+    font-weight: bold;
+    margin-left: 44px;
+    
+}
+.add{
+    display: flex;
+    
+}
+.input2{
+    width: 150px;
+    height: 30px;
+    
+
+}
+
+.label1{
+    margin-left: 44px;
+}
+.home1{
+    margin-left: 40px;
+    background-color:rgb(43, 8, 170) ;
+}
+.input4{
+    width: 320px;
+    height: 35px;
+    margin-left: 15px;
+    background-color:#fa5716;
+    border: none;
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+
+body {
+  font-family: "Open Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", Helvetica, Arial, sans-serif; 
+}   
+
